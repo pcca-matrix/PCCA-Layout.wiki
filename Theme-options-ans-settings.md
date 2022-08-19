@@ -1,4 +1,3 @@
-
 The majority of the options is set in the pcca layout settings menu ( by binding a key to the custom4 shortcut on the AM control menu)
 
 Main layout option is in Attract Mode's general options "Option -> Display Menu Options -> Layout -> pcca" (these options are global for all systems using pcca , you don't need to set for each system.)
@@ -31,7 +30,9 @@ Main layout option is in Attract Mode's general options "Option -> Display Menu 
 * Search Results, Choose the search method, options="show_results,next_match", default="show_results"
 
 * Keyboard Layout, Choose the keyboard layout, options="qwerty,azerty,alpha", default="alpha"
-### Not Used on public beta
+
+**Not Used on public beta**
+
 * Scraper User name, PCCA Scraper user name, options="", default="test"
 
 * Scraper password, PCCA Scraper password, options="", default="test"
