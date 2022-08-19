@@ -9,5 +9,7 @@ Set each system you have in the display menu list to 'pcca' if you want this sys
 
 For example:
 Configure->Displays->Mame->Layout and set to 'pcca'
+
 -OR-
+
 Configure->Displays->Nintendo Entertainment System->Layout and set to 'pcca'
