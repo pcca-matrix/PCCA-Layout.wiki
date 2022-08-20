@@ -53,6 +53,9 @@ As you navigate in a menu, you can move to another menu item by selecting it wit
 
 The menu contains differents options depending if you are in the main menu or in system menu.
 
+
+## Menu  
+
 * ### Theme
     All options set under this section are related to the theme we are on.
     
@@ -154,12 +157,38 @@ The menu contains differents options depending if you are in the main menu or in
             _By selecting this item you can move/zoom the frame overlay. (see key Binding)_
 
         - Overlay Below
-            _Put the overlay below the video snap yes/no_
         
-   - **Background**
+            _Put the overlay below the video snap yes/no_
+    
+    - **Background**
         - Animation
+            
+            _For the panning animation, if your background is less than 1.5X your resolution width or height, the background will be stretched_
         
         - Speed
-        
+            
+            _Animation speed (from 0.1 to 5.0)_ 
+ 
         - Delay
-        
+           
+           _Set the delay before the animation start (in seconde)._
+
+* ### Theme Settings
+
+    All options set under this section are related to the system we are on
+    - Globals Settings
+    
+    - Wheel
+    
+    - Sounds
+    
+    - Pointer
+    
+    - Special Artworks
+
+
+* ### Refresh stats 
+    _**Available only on main menu**_
+
+    Manually refresh the global stats
+
