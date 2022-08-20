@@ -102,11 +102,11 @@ The menu contains differents options depending if you are in the main menu or in
 
         - pos/size/rotate
        
-        _By selecting this item you can move/zoom/rotate the selected artwork. (see key Binding)_
+            _By selecting this item you can move/zoom/rotate the selected artwork. (see key Binding)_
             
         - Keep Aspect
     
-        _Keep artwork aspect ratio yes/no_
+            _Keep artwork aspect ratio yes/no_
         
         - Animation
         
@@ -211,18 +211,105 @@ The menu contains differents options depending if you are in the main menu or in
             - Active
             
                 _Show/Hide the scrolling text_
+                
+            - Main Menu Stats
+                
+                _Show/Hide scrolling stats on main menu_
+                
+            - Scrolling Text Position
+                
+                _Align the position of the scrolling text_
+                
+            - Scrolling Speed 
+            
+                _Specifies the scrolling text speed_
     
     - **Wheel**
-    
+        - Wheel Type
+        
+            _Choose between a vertical or rounded wheel_
+     
+        - Animations
+        
+            _Choose the animation you want for the wheel_
+        
+        - Wheel Transition time
+        
+            _Time in milliseconds for wheel spin_
+        
+        - Wheel fade time
+        
+            _Time in seconds for wheel fade out (negative value disable fading)_
+        
+        - Wheel fade alpha
+        
+            _Alpha value of the faded wheel (0.0 - 1.0)_
+            
+        - Number of wheel
+        
+            _Number of wheel slot to display_
+
+        - Main stats
+        
+            _Show/Hide scrolling stats on main menu_
+        
+        - Position
+        
+            _Align the position/size of the wheel_
+
     - **Sounds**
+        - Game Sound
+            
+            _Use ambiant games sound_
+        
+        - Wheel Click
+            
+            _Use wheel click sound_
     
     - **Pointer**
-    
+        - Position
+        
+            _Set the pointer position/size_
+        
+        - Animated Pointer
+            
+            _Use pointer animation_
+        
     - **Special Artworks**
-
+        - Special A,B,C
+            -  pos/size/rotate
+  
+                _By selecting this item you can move/zoom/rotate the special_
+            
+            - Active
+                
+                _enable or disable this special_
+                
+            - Start
+                
+                _Choose the position you want the special start his animation._
+                
+            - Animations
+            
+                _Choose the animation you want for the wheel_
+            
+            - Time In
+            
+                _Set the time the animation take to come (in seconds)_
+            
+            - Time Out
+            
+                _Set the time the animation take to go out (in seconds)_
+           
+           - Time Length
+            
+                _Set the time the animation stay at final position (in seconds)_
+           
+           - Delay
+                
+                _Set the delay before the animation start (in seconds)_
 
 * ### Refresh stats 
     _**Available only on main menu**_
 
     Manually refresh the global stats
-
