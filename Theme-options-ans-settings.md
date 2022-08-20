@@ -155,4 +155,11 @@ The menu contains differents options depending if you are in the main menu or in
 
         - Overlay Below
             _Put the overlay below the video snap yes/no_
-    
+        
+   - **Background**
+        - Animation
+        
+        - Speed
+        
+        - Delay
+        
