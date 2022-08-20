@@ -44,3 +44,17 @@ Main layout option is in Attract Mode's general options "Option -> Display Menu 
 * Scraper Language, PCCA Scraper prefered language, options="", default="Fr";
 
 ## PCCA settings Menu
+
+By binding a key to the Settings/Edit you can access the pcca settings menu.
+
+The menu contains differents options depending if you are in the main menu or in system menu.
+
+# Main Menu  
+
+* Theme
+ 
+* Theme Settings
+
+* Refresh stats
+
+    - Manually refresh the global stats
