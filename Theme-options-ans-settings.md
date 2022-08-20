@@ -53,7 +53,26 @@ As you navigate in a menu, you can move to another menu item by selecting it wit
 
 The menu contains differents options depending if you are in the main menu or in system menu.
 
-## Main 
+## Main  
 
-### Theme
+* ### Theme
+    All options set under this section are related to the theme we are on
+    - Artworks
 
+* ### Theme Settings
+
+    All options set under this section are related to the system we are on
+    - Globals Settings
+    
+    - Wheel
+    
+    - Sounds
+    
+    - Pointer
+    
+    - Special Artworks
+
+
+* ### Refresh stats (_**only on main menu**_)
+
+    Manually refresh the global stats
