@@ -51,7 +51,7 @@ The menu contains differents options depending if you are in the main menu or in
 
 ## Main Menu  
 
-* Theme
+### Theme
  
 * Theme Settings
 
