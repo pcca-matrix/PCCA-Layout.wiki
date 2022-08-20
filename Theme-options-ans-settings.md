@@ -53,7 +53,7 @@ As you navigate in a menu, you can move to another menu item by selecting it wit
 
 The menu contains differents options depending if you are in the main menu or in system menu.
 
-## Main  
+## Menu  
 
 * ### Theme
     All options set under this section are related to the theme we are on.
@@ -61,8 +61,10 @@ The menu contains differents options depending if you are in the main menu or in
     All these options will be written in the theme.xml file when you exit the menu.
     
     - **Artworks**
-        - Artwork1 (2,3,4,5,6)
+        - Artwork (1,2,3,4,5,6)
             - pos/size/rotate
+
+            By selecting this item you can move/zoom/rotate the selected artwork.
             
             - Keep Aspect
             
@@ -83,22 +85,3 @@ The menu contains differents options depending if you are in the main menu or in
     - Video Overlay
     
     - Background
-
-* ### Theme Settings
-
-    All options set under this section are related to the system we are on
-    - Globals Settings
-    
-    - Wheel
-    
-    - Sounds
-    
-    - Pointer
-    
-    - Special Artworks
-
-
-* ### Refresh stats 
-    _**Available only on main menu**_
-
-    Manually refresh the global stats
