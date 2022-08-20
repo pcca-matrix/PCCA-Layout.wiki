@@ -1,4 +1,6 @@
-The majority of the options is set in the pcca layout settings menu ( by binding a key to the custom4 shortcut on the AM control menu)
+### Theme options ans settings
+
+The majority of the options is set in the pcca settings menu.
 
 Main layout option is in Attract Mode's general options "Option -> Display Menu Options -> Layout -> pcca" (these options are global for all systems using pcca , you don't need to set for each system.)
 
