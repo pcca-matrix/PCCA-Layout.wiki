@@ -18,5 +18,9 @@ if your media folder contains more than one media , a double arrow will be displ
 
 by pressing your select key , you can move or zoom the artwork.
 
-if you start a video filename with "Commercial" and end the filename with a date (4 digits) ex:Commercial (Australia) 1983.mp4 a crt frame will be applied according to the defined year. 
+if you start a video filename with "Commercial" and end the filename with a date (4 digits) ex:Commercial (Australia) 1983.mp4 a crt frame will be applied according to the defined year.
+
+You can also add text below a media, name a .txt file the same name as the media you want to comment.
+
+in this scenario, the screen will be divided horizontally, the image will be above and the text below.
 
