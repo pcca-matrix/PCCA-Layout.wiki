@@ -56,8 +56,33 @@ The menu contains differents options depending if you are in the main menu or in
 ## Main  
 
 * ### Theme
-    All options set under this section are related to the theme we are on
-    - Artworks
+    All options set under this section are related to the theme we are on.
+    
+    All these options will be written in the theme.xml file when you exit the menu.
+    
+    - **Artworks**
+        - Artwork1 (2,3,4,5,6)
+            - pos/size/rotate
+            
+            - Keep Aspect
+            
+            - Animation
+            
+            - Rest
+            
+            - Start
+            
+            - Time
+            
+            - Delay
+            
+            - Z-Order
+    
+    - Video
+    
+    - Video Overlay
+    
+    - Background
 
 * ### Theme Settings
 
@@ -77,4 +102,3 @@ The menu contains differents options depending if you are in the main menu or in
     _**Available only on main menu**_
 
     Manually refresh the global stats
-
