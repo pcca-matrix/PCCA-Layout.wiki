@@ -47,14 +47,13 @@ Main layout option is in Attract Mode's general options "Option -> Display Menu 
 
 By binding a key to the Settings/Edit you can access the pcca settings menu.
 
+Use the Up,Down,Select keys on the keyboard / joystick to navigate.
+
+As you navigate in a menu, you can move to another menu item by selecting it with the select key. 
+
 The menu contains differents options depending if you are in the main menu or in system menu.
 
-## Main Menu  
+## Main 
 
 ### Theme
- 
-* Theme Settings
 
-* Refresh stats
-
-    - Manually refresh the global stats
