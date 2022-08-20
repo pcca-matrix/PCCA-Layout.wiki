@@ -176,15 +176,49 @@ The menu contains differents options depending if you are in the main menu or in
 * ### Theme Settings
 
     All options set under this section are related to the system we are on
-    - Globals Settings
+    - **Globals Settings**
+
+        - Overrides Transitions
+
+            _Enable or disable the Video Transitions_
+            
+        - Background Stretch
+        
+            _when using Real Hyperspin theme , stretch only the background to your screen resolution._
+            
+        - Bezel
+        
+            _Use bezel on Hyperspin theme (only if backgrounsd is not set to stretch)_        
+        
+        - Bezel on top
+        
+            _Put bezel on top of the artworks or below_
+        
+        - Background Transitions
+        
+            _Use background transitions_
+            
+        - Reload Backgrounds
+        
+            _Reload transitions when navigating on default theme_
+        
+        - Aspect
+        
+            _Theme aspect (Stretch or Center real Hyperspin theme)_
+
+        - Scrolling Text
+        
+            - Active
+            
+                _Show/Hide the scrolling text_
     
-    - Wheel
+    - **Wheel**
     
-    - Sounds
+    - **Sounds**
     
-    - Pointer
+    - **Pointer**
     
-    - Special Artworks
+    - **Special Artworks**
 
 
 * ### Refresh stats 
