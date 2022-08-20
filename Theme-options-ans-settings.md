@@ -188,7 +188,7 @@ The menu contains differents options depending if you are in the main menu or in
             
         - Bezel
         
-            _Use bezel on Hyperspin theme (only if backgrounsd is not set to stretch)_        
+            _Use bezel on Hyperspin theme (only if background is not set to stretch)_        
         
         - Bezel on top
         
