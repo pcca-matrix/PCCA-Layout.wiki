@@ -3,7 +3,7 @@ The majority of the options is set in the pcca settings menu.
 Main layout option is in Attract Mode's general options "Option -> Display Menu Options -> Layout -> pcca" (these options are global for all systems using pcca , you don't need to set for each system.)
 
 
-## Main Options list
+# Main Options list
 
 * Special Artwork -> Enable or disable the special artwork (if No, special is disabled globally), options="Yes, No", default = "Yes"
 
@@ -43,13 +43,13 @@ Main layout option is in Attract Mode's general options "Option -> Display Menu 
 
 * Scraper Language, PCCA Scraper prefered language, options="", default="Fr";
 
-## PCCA settings Menu
+# PCCA settings Menu
 
 By binding a key to the Settings/Edit you can access the pcca settings menu.
 
 The menu contains differents options depending if you are in the main menu or in system menu.
 
-# Main Menu  
+## Main Menu  
 
 * Theme
  
