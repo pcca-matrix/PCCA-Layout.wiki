@@ -73,6 +73,8 @@ The menu contains differents options depending if you are in the main menu or in
     - Special Artworks
 
 
-* ### Refresh stats (_**only on main menu**_)
+* ### Refresh stats 
+    _**Available only on main menu**_
 
     Manually refresh the global stats
+
