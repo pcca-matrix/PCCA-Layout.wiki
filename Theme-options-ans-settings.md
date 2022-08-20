@@ -154,5 +154,5 @@ The menu contains differents options depending if you are in the main menu or in
             _By selecting this item you can move/zoom the frame overlay. (see key Binding)_
 
         - Overlay Below
-            _Put the overlay below the video snap yes/no _
+            _Put the overlay below the video snap yes/no_
     
