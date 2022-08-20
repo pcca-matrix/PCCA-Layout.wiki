@@ -1,5 +1,6 @@
+### Extras Artworks 
 
-By binding a key to the **Extra Artworks Key** you can access the extra layout screen.
+By binding a key to the [Extra Artworks Key](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#main-options-list) you can access the extra layout screen.
 
 it can be for games or for systems (main menu)
 
