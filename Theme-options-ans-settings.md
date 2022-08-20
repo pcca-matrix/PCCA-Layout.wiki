@@ -53,8 +53,6 @@ As you navigate in a menu, you can move to another menu item by selecting it wit
 
 The menu contains differents options depending if you are in the main menu or in system menu.
 
-## Menu  
-
 * ### Theme
     All options set under this section are related to the theme we are on.
     
@@ -63,25 +61,98 @@ The menu contains differents options depending if you are in the main menu or in
     - **Artworks**
         - Artwork (1,2,3,4,5,6)
             - pos/size/rotate
-
-            By selecting this item you can move/zoom/rotate the selected artwork.
+               
+                _By selecting this item you can move/zoom/rotate the selected artwork. (see key Binding)_
             
             - Keep Aspect
             
+                _Keep artwork aspect ratio yes/no_
+            
             - Animation
             
+                _Select an animation you want for this artwork or none_
+            
             - Rest
+                     
+                _Select a resting animation or none_
+                
+                _Resting animation start after the main animation finish_ 
             
             - Start
             
-            - Time
+                _Choose the position you want the artwork start his animation._
             
+            - Time
+                
+                _Set the time the animation takes to run (in seconde)._
+                
             - Delay
+                
+                _Set the delay before the animation start (in seconde)._
             
             - Z-Order
+            
+                _Set the z-order index for this artwork_
     
-    - Video
     
-    - Video Overlay
+    - **Video**
+
+        - pos/size/rotate
+       
+        _By selecting this item you can move/zoom/rotate the selected artwork. (see key Binding)_
+            
+        - Keep Aspect
     
-    - Background
+        _Keep artwork aspect ratio yes/no_
+        
+        - Animation
+        
+            _Select an animation you want or none_
+        
+        - Rest
+                 
+            _Select a resting animation or none_
+            
+            _Resting animation start after the main animation finish_ 
+        
+        - Borders
+            You can draw 3 colored border frame around the video with this menu.
+            
+            - Shape
+            
+                Set border to rounded or square
+            
+            - Border1,2,3 Size
+            
+                Choose the size you want for the borders
+                
+            - Border1,2,3 Color
+            
+                Set the color you want for the border (in html color code without tjhe # ex: FFFFFF)
+        - Start
+        
+            _Choose the position you want the video start his animation._
+        
+        - Time
+            
+            _Set the time the animation takes to run (in seconde)._
+            
+        - Delay
+            
+            _Set the delay before the animation start (in seconde)._
+        
+        - Crt Scanline
+            
+            _Add a scanline effect to the video snap_
+        
+    - **Video Overlay**
+    
+        _If you dont want to use the border function , you can add a video.png image in the theme folder_
+        
+        - pos/size/rotate
+       
+            _By selecting this item you can move/zoom the frame overlay. (see key Binding)_
+
+        - Overlay Below
+            _Put the overlay below the video snap yes/no _
+    
