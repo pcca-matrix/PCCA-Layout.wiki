@@ -1,0 +1,16 @@
+Home
+- [[Getting Started]]
+- [Folders structure](https://github.com/pcca-matrix/PCCA-Layout/wiki/Folders-structure)
+- [[Theme options and settings]]
+   - [Main Options list](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#main-options-list)
+   - [PCCA settings Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#pcca-settings-menu)
+   - [Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#menu)
+      - [Theme](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#theme)
+      - [Theme Settings](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#theme-settings)
+      - [Refresh stats](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-ans-settings#refresh-stats)
+- [Extras Artworks](https://github.com/pcca-matrix/PCCA-Layout/wiki/Extras-Artworks)
+- [Key Bindings](https://github.com/pcca-matrix/PCCA-Layout/wiki/Key-Bindings)
+- [Loader](https://github.com/pcca-matrix/PCCA-Layout/wiki/Loader)
+- [Overview](https://github.com/pcca-matrix/PCCA-Layout/wiki/Overview)
+- [Screensaver](https://github.com/pcca-matrix/PCCA-Layout/wiki/Screensaver)
+- [Scraper](https://github.com/pcca-matrix/PCCA-Layout/wiki/Scraper)
