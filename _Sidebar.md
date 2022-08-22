@@ -4,7 +4,7 @@
 - [Theme options and settings](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings)
    - [Main Options list](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#main-options-list)
    - [PCCA settings Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#pcca-settings-menu)
-   - [Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#3menu)
+   - [Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#menu)
       - [Theme](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#theme)
       - [Theme Settings](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#theme-settings)
       - [Refresh stats](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#refresh-stats)
