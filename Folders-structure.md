@@ -14,7 +14,7 @@ The Media folder is where all the themes, box art, videos, etc are located, it c
 
 **directory structure in detail**
 
-### FrontEnd
+## FrontEnd
 
     ├── Media
     │   ├── FrontEnd
@@ -27,7 +27,28 @@ The Media folder is where all the themes, box art, videos, etc are located, it c
 
 
 
-# System Name
+## Main Menu
+
+    ├── Media
+    │   ├── Main Menu
+    │   │   ├── Images
+    │   │   │   ├── Artworks
+    │   │   │   ├── Background
+    │   │   │   ├── Other
+    │   │   │   ├── Special
+    │   │   │   ├── Wheel
+    │   │   ├── Sound
+    │   │   │   ├── Wheel Sounds
+    │   │   ├── Themes
+    │   │   │   ├── {Sega 32X}   
+    │   │   │   ├── {Sega CD}   
+    │   │   │   ├── {....}   
+    │   │   ├── Video
+    │   │   │   │── Override Transitions
+
+
+
+## System
  
 Each system has the following structure.
 
@@ -60,3 +81,4 @@ Folder must be named as the system name.
     │   │   │   ├── {....}   
     │   │   ├── Video
     │   │   │   │── Override Transitions
+
