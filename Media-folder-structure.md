@@ -40,9 +40,9 @@ The Media folder is where all the themes, box art, videos, etc are located, it c
     │   │   ├── Sound
     │   │   │   ├── Wheel Sounds
     │   │   ├── Themes
-    │   │   │   ├── {Sega 32X}   
-    │   │   │   ├── {Sega CD}   
-    │   │   │   ├── {....}   
+    │   │   │   ├── Sega 32X   
+    │   │   │   ├── Sega CD   
+    │   │   │   ├── ....   
     │   │   ├── Video
     │   │   │   │── Override Transitions
 
@@ -78,8 +78,8 @@ Folder must be named as the system name.
     │   │   │   ├── Wheel Sounds
     │   │   ├── Themes
     │   │   │   ├── Default   
-    │   │   │   ├── {ROM_NAME}   
-    │   │   │   ├── {....}   
+    │   │   │   ├── ROM_NAME   
+    │   │   │   ├── ....  
     │   │   ├── Video
     │   │   │   │── Override Transitions
 
