@@ -14,7 +14,7 @@ The Media folder is where all the themes, box art, videos, etc are located, it c
 
 **directory structure in detail**
 
-## FrontEnd
+# FrontEnd
 
     ├── Media
     │   ├── FrontEnd
@@ -26,10 +26,8 @@ The Media folder is where all the themes, box art, videos, etc are located, it c
 
 
 
-### Main Menu
 
-
-### System Name
+# System Name
  
 Each system has the following structure.
 
