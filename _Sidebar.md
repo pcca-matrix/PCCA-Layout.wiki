@@ -4,7 +4,7 @@
 - [Media folder structure](./Media-folder-structure)
    - [FrontEnd](./Media-folder-structure#frontend)
    - [Main Menu](./Media-folder-structure#main-menu)
-   - [System](./Media-folder-system#main-menu)
+   - [System](./Media-folder-structure#system)
 - [Theme options and settings](./Theme-options-and-settings)
    - [Main Options list](./Theme-options-and-settings#main-options-list)
    - [PCCA settings Menu](./Theme-options-and-settings#pcca-settings-menu)
