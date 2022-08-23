@@ -71,7 +71,8 @@ Folder must be named as the system name.
     │   │   │   ├── Special
     │   │   │   ├── Wheel
     │   │   ├── Sound
-    │   │   │   ├── Background Music   
+    │   │   │   ├── Background Music
+    │   │   │   ├── Game Start    
     │   │   │   ├── System Start   
     │   │   │   ├── System Exit   
     │   │   │   ├── Wheel Sounds
