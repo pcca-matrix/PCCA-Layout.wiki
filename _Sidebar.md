@@ -1,7 +1,7 @@
 ## Menu
 [Home](https://github.com/pcca-matrix/PCCA-Layout/wiki)
 - [[Getting Started]]
-- [Folders structure](./Folders-structure)
+- [Media folder structure](./Media folder structure)
    - [FrontEnd](./Folders-structure#frontend)
    - [Main Menu](./Folders-structure#main-menu)
 - [Theme options and settings](./Theme-options-and-settings)
