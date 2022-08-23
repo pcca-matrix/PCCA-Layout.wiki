@@ -2,7 +2,8 @@
 [Home](https://github.com/pcca-matrix/PCCA-Layout/wiki)
 - [[Getting Started]]
 - [Folders structure](https://github.com/pcca-matrix/PCCA-Layout/wiki/Folders-structure)
-   - [FrontEnd](https://github.com/pcca-matrix/PCCA-Layout/wiki/Folders-structure#frontend)
+   - [FrontEnd](./Folders-structure#frontend)
+   - [Main Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Folders-structure#main-menu)
 - [Theme options and settings](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings)
    - [Main Options list](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#main-options-list)
    - [PCCA settings Menu](https://github.com/pcca-matrix/PCCA-Layout/wiki/Theme-options-and-settings#pcca-settings-menu)
