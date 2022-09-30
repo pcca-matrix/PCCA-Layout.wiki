@@ -14,3 +14,5 @@ Configure->Displays->Mame->Layout and set to 'pcca'
 -OR-
 
 Configure->Displays->Nintendo Entertainment System->Layout and set to 'pcca'
+
+Set "Image cache size" to zero in Configure->General
