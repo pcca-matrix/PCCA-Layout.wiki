@@ -227,8 +227,16 @@ The menu contains differents options depending if you are in the main menu or in
     - **Wheel**
         - Wheel Type
         
-            _Choose between a vertical or rounded wheel_
+            _Choose between wheel position : left, right, top, bottom_        
+        
+        - Rounded
+        
+            _Choose between a flat or curved wheel_
      
+        - Spin start
+        
+            _The wheel start spinning when you enter a system _        
+            
         - Animations
         
             _Choose the animation you want for the wheel_
@@ -247,7 +255,27 @@ The menu contains differents options depending if you are in the main menu or in
             
         - Number of wheel
         
-            _Number of wheel slot to display_
+            _Number of wheel slot to display_        
+            
+        - Curve
+        
+            _Set the curvature of thge wheel (1.0 - 5.0)_        
+        
+        - Elements Size
+        
+            _Set the size (scale) of the wheel elements (0.5 - 5.0)_       
+
+        - Center Zoom
+        
+            _Set the size (scale) of the center wheel elements for a zoom effect when you navigate (0.5 - 5.0)_        
+            
+        - Medias
+        
+            _Choose the media used on the wheel (Wheel, Artwork5 (cover), Artwork6 (support) )_        
+            
+        - Frame
+        
+            _Set a frame for the wheel elements_
 
         - Main stats
         
