@@ -18,4 +18,4 @@
 - [Overview](./Overview)
 - [Screensaver](./Screensaver)
 - [Scraper](./Scraper)
-- [Kiosk Mode](./kiosk)
+- [Kiosk Mode](./Kiosk)
