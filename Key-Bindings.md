@@ -17,6 +17,14 @@ controls.HC    <- ["Joy0 Button5", "H"];  // centers the media horizontally in t
 
 controls.VC    <- ["Joy0 Button4", "V"]; // centers the media vertically in the screen
 
+controls.PL <- ["Joy0 Button12", "P"]; // 3D rotate X axis+
+
+controls.PR <- ["Joy0 Button13", "M"]; // 3D rotate Y axis+
+
+controls.ML <- ["Joy0 Button10", "O"]; // 3D rotate X axis-
+
+controls.MR <- ["Joy0 Button11", "L"]; // 3D rotate Y axis-
+
 if( my_config["JoyType"]  == "Dinput"){ // directinput controller
 
     controls.C     <- ["Joy0 Button7", "Add"]; // rotate clockwise
